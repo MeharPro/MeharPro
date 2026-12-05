@@ -39,4 +39,4 @@ npx genclass
 
 **Stack:** TypeScript, Python, React, Next.js, Node.js, Cloudflare Workers, Firebase, Supabase, Java, C++, Power BI.
 
-[meharkhanna.me](https://meharkhanna.me) · [LinkedIn](https://linkedin.com/in/mehar-khanna-90854b21a) · [Devpost](https://devpost.com/meharpro)
+[meharkhanna.me](https://meharkhanna.me) · [LinkedIn](https://www.linkedin.com/in/mehar-khanna-ca) · [Devpost](https://devpost.com/meharpro)
