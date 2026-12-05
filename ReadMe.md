@@ -1,41 +1,42 @@
-# Hi, I'm Mehar Khanna
+<a href="https://genclass.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img alt="Mehar Khanna. Co-founder and CTO of GenClass. See what breaks. Fix it live." src="assets/banner-light.svg" width="100%">
+  </picture>
+</a>
 
-I build full-stack, AI, education, and developer-tooling projects that people can actually use. Most of my public work is practical: prototypes that ship, tools for students and developers, and experiments that make technical ideas easier to understand.
+I'm the co-founder and CTO of [GenClass](https://genclass.dev), CTO of Daybot, and a Computer Science student at the University of Waterloo.
 
-- Winner, Hack the North 2025 for [Tarazoo](https://github.com/MeharPro/Tarazoo)
-- Founder of [Tutor-Tron](https://github.com/MeharPro/Tutor-Tron), an AI learning platform used by 500+ students
-- Builder of [Edgar AI](https://github.com/MeharPro/Edgar-AI), a VS Code developer productivity extension
-- Experience with Python automation, TypeScript full-stack apps, C++/firmware, Power BI, and DAX
+## Now building: GenClass
 
-[Personal website](https://meharkhanna.vercel.app/) | [Devpost](https://devpost.com/meharpro) | [LinkedIn](https://linkedin.com/in/mehar-khanna-90854b21a)
+GenClass catches the bugs your users hit that error trackers miss: responses that land over newer data, double submits and failure storms. It reports each one with the evidence, and fixes them once you turn that on.
 
-## Featured Projects
+It started at Daybot. Every app we shipped had the same kinds of runtime bugs, and I wanted one tool any developer could add instead of patching them one project at a time. I work on the runtime, the model, testing and integrations.
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [Tutor-Tron](https://github.com/MeharPro/Tutor-Tron) | AI-based learning platform focused on equitable student support. Used by 500+ students. | JavaScript |
-| [Tarazoo](https://github.com/MeharPro/Tarazoo) | Hack the North 2025 winning project. | TypeScript |
-| [Edgar AI](https://github.com/MeharPro/Edgar-AI) | VS Code extension for developer productivity. | TypeScript |
-| [PropagandAI](https://github.com/MeharPro/PropagandAI) | Local AI project for teaching people how to recognize bias and propaganda in model responses. | Java |
-| [Spatial Head Tracking Audio](https://github.com/MeharPro/Spatial-Head-Tracking-Audio) | Head-tracked spatial audio for regular headphones. | Python |
-| [Mehar's Mac Cleaner](https://github.com/MeharPro/Mehar-s-Mac-Cleaner) | Transparent shell script for clearing common macOS clutter without a black-box cleaner app. | Shell |
+How it's built:
 
-## What I Care About
+- **A model on the device.** About 10 MB, running in the user's browser in a Web Worker on WebGPU or WASM. Every report comes with its evidence.
+- **Report first, fix when asked.** By default it only watches: it never holds, delays or changes a request. Guard mode is opt-in.
+- **Open source.** [`@genclass/runtime`](https://github.com/genclass-dev/GenClass) is Apache-2.0 and runs in React, Next.js, Vue, SvelteKit, Angular, Solid and plain HTML apps.
+- **Made for coding agents.** A plugin for Claude Code, Codex, Cursor and Gemini CLI lets an agent see the race, replay it and prove the fix.
 
-- Useful open-source tools with clear setup instructions and readable code
-- Education technology that helps students access support earlier
-- AI projects that are local-first, explainable, or intentionally scoped
-- Developer workflows that reduce friction without hiding how things work
+```bash
+npx genclass
+```
 
-## Core Stack
+[genclass.dev](https://genclass.dev) · [GitHub](https://github.com/genclass-dev/GenClass) · [Discord](https://discord.gg/KyKbg6HR76)
 
-Python, TypeScript, JavaScript, React, Next.js, Node.js, Java, C++, Shell, Firebase, Supabase, Vercel, Power BI, DAX.
+## Other projects
 
-## Open Source Direction
+| Project | What it is |
+| --- | --- |
+| [Tarazoo](https://github.com/MeharPro/Tarazoo) | Hack the North 2025 winner. A point-of-sale system with computer-vision product recognition and an MINLP inventory optimizer. |
+| [Tutor-Tron](https://github.com/MeharPro/Tutor-Tron) | AI learning platform used by 500+ students. |
+| [CS 135 Predicted Finals](https://github.com/MeharPro/cs135-predicted-finals) | Nine practice finals for Waterloo's CS 135, with solutions, marking schemes and tested Racket code. |
+| [Spatial Head Tracking Audio](https://github.com/MeharPro/Spatial-Head-Tracking-Audio) | Head-tracked spatial audio for any headphones, using a webcam. |
+| [Edgar AI](https://github.com/MeharPro/Edgar-AI) | VS Code extension for coding with AI. |
+| [PropagandAI](https://github.com/MeharPro/PropagandAI) | A local model trained on propaganda, to show how easily single-source data biases an AI. |
 
-I am actively improving my public repositories so they are easier to install, evaluate, and contribute to. Current priorities:
+**Stack:** TypeScript, Python, React, Next.js, Node.js, Cloudflare Workers, Firebase, Supabase, Java, C++, Power BI.
 
-- Document setup, usage, and project goals more clearly
-- Add contribution guidelines to projects that are ready for outside contributors
-- Keep project READMEs focused on reproducible demos, screenshots, and real usage
-- Turn hackathon and prototype code into maintainable public projects where possible
+[meharkhanna.me](https://meharkhanna.me) · [LinkedIn](https://linkedin.com/in/mehar-khanna-90854b21a) · [Devpost](https://devpost.com/meharpro)

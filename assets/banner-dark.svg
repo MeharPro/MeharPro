@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Mehar Khanna. Co-founder and CTO of GenClass. See what breaks. Fix it live.">
+  <defs>
+    <radialGradient id="g" cx="1020" cy="40" r="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3DDC97" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#3DDC97" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .cur { animation: b 1.1s steps(1) infinite; }
+      @keyframes b { 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .cur { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1280" height="360" rx="18" fill="#0C0E12"/>
+  <rect width="1280" height="360" rx="18" fill="url(#g)"/>
+  <rect x="0.5" y="0.5" width="1279" height="359" rx="17.5" fill="none" stroke="rgba(233,235,241,0.10)"/>
+  <g transform="translate(72 58) scale(0.46)"><path fill="#E9EBF1" fill-rule="evenodd" d="M4.60 70.39L30.31 97L95.40 97L67.83 41.85L59.09 46.22L77.18 82.41L34.53 56.46L34.53 23.58L72.09 12.36L69.29 3L20.45 17.59ZM34.53 87.23L34.53 63.32L73.82 87.23ZM15.60 67.71L28.29 25.45L28.67 25.33L28.67 81.24Z"/></g>
+  <text x="134" y="96" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8" fill="#E9EBF1">Mehar Khanna</text>
+  <text x="72" y="150" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" fill="#AEB4C2">Co-founder &amp; CTO, <tspan fill="#3DDC97">GenClass</tspan>  ·  CTO, Daybot  ·  CS at Waterloo</text>
+  <text x="72" y="236" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="40" font-weight="600" letter-spacing="-0.6" fill="#E9EBF1">See what breaks.</text>
+  <text x="72" y="290" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="40" font-weight="600" letter-spacing="-0.6" fill="#3DDC97">Fix it live.</text>
+  <rect class="cur" x="372" y="258" width="20" height="36" fill="#3DDC97"/>
+  <rect x="968" y="230" width="240" height="52" rx="10" fill="#15171F" stroke="rgba(233,235,241,0.10)"/>
+  <text x="992" y="263" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#E9EBF1"><tspan fill="#3DDC97">$</tspan> npx genclass</text>
+  <text x="1208" y="318" text-anchor="end" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#858C9C">genclass.dev</text>
+</svg>
